@@ -1,7 +1,5 @@
  @media (width < 1000px){
-    body{
-        background-color: #647737;
-    }
+
     .telefono{
         display: flex;
     }
@@ -13,6 +11,10 @@
     }
 }
 @media (width < 500px){
+
+section-flex{
+ width: 80%;
+   }
 
 
 

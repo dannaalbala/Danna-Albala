@@ -2,7 +2,7 @@
 body{
     background-color: #647737;
  }
- }
+ 
 
 .telefono {
    display: flex;
@@ -15,3 +15,7 @@ body{
  .ocular-celu {
     display: none;
  }
+
+
+ }
+}

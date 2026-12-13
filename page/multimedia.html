@@ -9,18 +9,38 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/multimedia.css">
-    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
 <body>
-<nav>
-    <a href="../index.html">Inicio</a>
-   <a href="../index.html#Sobre la serie">Sobre la serie</a>
-   <a href="./elenco.html">Elenco</a>
-   <a href="../index.html#Temporadas & Episodio">Temporadas & Episodio</a>
-   <a href="./curiosidades.html">Curiosidades</a>
-    <a href="./multimedia.html">Multimedia</a>
-     <a href="./contacto.html">Contacto</a>
-    </nav>
+
+<header class="telefono" >
+
+    <svg id="menu" onclick="hamburguesa()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1f1f1f"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg>
+    
+    <svg id="cerrar" class="oculto" onclick="cerrarhamburguesa()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1f1f1f"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg>
+
+  <nav id="hamburguesa" class="hamburguesa oculto" >
+  <a href="../index.html">Inicio</a>
+  <a href="../index.html#Sobre la serie">Sobre la serie</a>
+  <a href="../index.html#Temporadas & Episodio">Temporadas & Episodio</a>
+  <a href="./elenco.html">Elenco</a>
+  <a href="./curiosidades.html">Curiosidades</a>
+  <a href="./multimedia.html">Multimedia</a>
+  <a href="./contacto.html">Contacto</a>
+</nav>
+  </header>
+
+   <header class="comun" >
+    <nav>
+  <a href="../index.html">Inicio</a>
+  <a href="../index.html#Sobre la serie">Sobre la serie</a>
+  <a href="../index.html#Temporadas & Episodio">Temporadas & Episodio</a>
+  <a href="./elenco.html">Elenco</a>
+  <a href="./curiosidades.html">Curiosidades</a>
+  <a href="./multimedia.html">Multimedia</a>
+  <a href="./contacto.html">Contacto</a>
+</nav>
+  </header>
 
     <main>
 <article>
@@ -32,8 +52,12 @@
 <section-flex>
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101012.59964477354!2d34.48203244195796!3d31.42711031792199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1500492432a7c98b%3A0x6a6b422013352cba!2sIsrael!5e0!3m2!1ses!2sar!4v1792459429721!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </article>
+
 </section-flex>
 
     </main>
+
+<script async src="script.js"></script>
+
 </body>
 </html>

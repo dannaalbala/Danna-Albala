@@ -1,6 +1,5 @@
  @media (width < 1000px) {
     body {
-        background-color: #647737;
         margin: 20px;             
     }
     .telefono {
@@ -32,7 +31,7 @@
         margin-left: 0;
         flex-direction: column;
         box-sizing: border-box;
-    }
+    }   
 
     section-flex iframe {
         width: 100%;

@@ -26,6 +26,20 @@
     .series {
         gap: 20px;
     }
+
+    section-flex:not(.flex-serie) {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+    }
+
+    section-flex iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+
 }
 
 @media (width < 700px) {

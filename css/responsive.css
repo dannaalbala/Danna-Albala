@@ -1,46 +1,35 @@
- @media (width < 1000px){
-
-    .telefono{
+ @media (width < 1000px) {
+    body {
+        background-color: #647737;
+        margin: 20px;             
+    }
+    .telefono {
         display: flex;
     }
-    .comun{
+    .comun {
         display: none;
     }
-    .ocultar-celu{
+    .ocultar-celu {
         display: none;
     }
-}
-@media (width < 500px){
-
-section-flex{
- width: 80%;
-   }
-}
-
-
-@media (width < 1000px) {
 
     .flex-serie {
-        width: 45%;                /* 2 por fila */
+        width: 45%;               
     }
-
     section-flex {
         padding: 20px;
     }
-
     section-flex article {
         width: 100%;
         padding: 10px;
     }
-
     .series {
         gap: 20px;
     }
 }
 
 @media (width < 700px) {
-
     .flex-serie {
-        width: 100%;               /* 1 por fila en celu */
+        width: 100%;             
     }
 }
